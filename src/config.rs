@@ -1577,6 +1577,7 @@ pub const SUPPORTED_FEATURE_FLAGS: &[&str] = &[
     // Autofill Team
     "undetermined-cipher-scenario-logic",
     "enable-basic-auth-response",
+    "enable-inline-menu-filtering",
     "fill-assist-targeting-rules",
     "ssh-agent-v2",
     "ssh-ecdsa",
